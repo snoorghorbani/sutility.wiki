@@ -15,3 +15,9 @@ _.dashCase("to be orNot-to be_this isThe.problem")
 _.pascalCase("to be or Not-to be_this isThe.problem")
 => "ToBeOrNotToBeThisIsTheProblem"
 ```
+
+## trim
+```javascript
+_.trim("    to be    orNot-to be_this is.problem    ")
+=> "to be    orNot-to be_this is.problem"
+```
