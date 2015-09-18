@@ -1,7 +1,7 @@
 ## camelCase
 ```javascript
-_.camelCase("camel-case")
-=> "camelCase"
+_.camelCase("to be or Not-to be_this is.problem")
+=> "toBeOrNotToBeThisIsProblem"
 ```
 
 ## dashCase
@@ -12,6 +12,6 @@ _.dashCase("camelCase")
 
 ## pascalCase
 ```javascript
-_.pascalCase("camel-case")
-=> "CamelCase"
+_.pascalCase("to be or Not-to be_this is.problem")
+=> "ToBeOrNotToBeThisIsProblem"
 ```
