@@ -25,5 +25,5 @@ _.trim("    to be    orNot-to be_this is.problem    ")
 ## spliteAndTrim
 ```javascript
 _.spliteAndTrim("    to be    orNot-to be_this is.problem    ")
-=> ["to", "be", "or", "not-to", "be_this", "is.problem"]
+=> ["to", "be", "orNot-to", "be_this", "is.problem"]
 ```
