@@ -6,8 +6,8 @@ _.camelCase("to be or Not-to be_this is.problem")
 
 ## dashCase
 ```javascript
-_.dashCase("camelCase")
-=> "camel-case"
+_.dashCase("to be orNot-to be_this is.problem")
+=> "to-be-or-not-to-be-this-is-problem"
 ```
 
 ## pascalCase
