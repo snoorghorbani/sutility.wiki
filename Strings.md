@@ -1,0 +1,3 @@
+# camelCase
+# dashCase
+# pascalCase
