@@ -3,6 +3,7 @@
 * [[Arrays]]
 * [[Functions]]
 * [[Objects]]
+* [[Strings]]
 * [[Framwork]]
 * [[Utility]]
 * [[Checker]]
