@@ -11,5 +11,5 @@
 * [[Events]]
 
 **Reference Docs**
-* [[API Reference|http://angular-ui.github.io/ui-router/site]]
-* [[Sample App|http://angular-ui.github.io/ui-router/sample]]
+* [[API Reference]]
+* [[Sample App]]
