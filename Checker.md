@@ -1,6 +1,6 @@
 [[Object|Checker#object]]
 [[Array|Checker#array]]
-## Object
+## Object [[doc.md|https://github.com/snoorghorbani/sutility/blob/master/docs/is.md]]
 ### is.object
 ``` javascript 
 _.is.object({});
@@ -38,7 +38,7 @@ _.if.is.not.object([],function(){
 => "is not object"
 ```
 
-## Array
+## Array  [[doc.md|https://github.com/snoorghorbani/sutility/blob/master/docs/array.md]]
 ### is.array
 ``` javascript 
 _.is.array([]);
