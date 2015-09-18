@@ -1,1 +1,1 @@
-sdfsdf
+[is.array](https://github.com/snoorghorbani/sutility/wiki/isArray)
