@@ -5,8 +5,8 @@
 
 Alternatively you can also use curly brackets:
 ```javascript
-// identical to previous example
-url: "/contacts/{contactId}" 
+is.arguments(arguments);
+=> true
 ```
 
 **Examples:**
