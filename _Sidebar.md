@@ -1,6 +1,6 @@
 **In-Depth Guide**
 * [[State Manager|Home]]
-* [[isArray]]
+* [[is.array]]
 * [[Multiple Named Views]]
 * [[URL Routing]]
 * [[The Components]]
