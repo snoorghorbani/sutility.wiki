@@ -4,7 +4,7 @@
 * [[Functions]]
 * [[Objects]]
 * [[Strings]]
-* [[Framwork]]
+* [[Framework]]
 * [[Utility]]
 * [[Checker]]
 * [[Patterns]]
