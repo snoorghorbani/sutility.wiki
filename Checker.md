@@ -1,5 +1,5 @@
-[[Object|Checker#isobject]]
-
+[[Object|Checker#object]]
+[[Array|Checker#array]]
 ## Object
 ### is.object
 ``` javascript 
@@ -37,3 +37,5 @@ _.if.is.not.object([],function(){
 });
 => "is not object"
 ```
+
+## Array
