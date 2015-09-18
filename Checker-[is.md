@@ -24,14 +24,14 @@ _.is.not.object("string");
 ### if.is.object
 ``` javascript 
 _.if.is.object({},function(){
-console.log("is object");
+   console.log("is object");
 });
 => "is object"
 ```
 ### if.is.not.object
 ``` javascript 
 _.if.is.not.object([],function(){
-console.log("is not object");
+   console.log("is not object");
 });
 => "is not object"
 ```
