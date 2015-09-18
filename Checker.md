@@ -1,3 +1,5 @@
+[[Object|Checker#isobject]]
+
 ## Object
 ### is.object
 ``` javascript 
