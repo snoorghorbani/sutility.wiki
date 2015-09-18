@@ -6,7 +6,7 @@
 * [[Strings]]
 * [[Framework]]
 * [[Utility]]
-* [[Checker]]
+* [[Checker [is]]]
 * [[Patterns]]
 * [[Events]]
 
