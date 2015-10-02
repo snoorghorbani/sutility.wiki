@@ -9,6 +9,7 @@
 * [[Checker]]
 * [[Patterns]]
 * [[Events]]
+* [[Modules]]
 
 **Reference Docs**
 * [[API Reference]]
