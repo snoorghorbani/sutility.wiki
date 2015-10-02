@@ -1,1 +1,1 @@
-# [[callBox|https://github.com/snoorghorbani/sutility/blob/master/docs/functions/callBox.md]]
+# callBox [[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/functions/callBox.md]]
