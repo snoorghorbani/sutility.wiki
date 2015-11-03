@@ -7,7 +7,7 @@
 [[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/activate.md]]
 
 ####attach
-> ```instance[Object] _.dictionary.new(*default[Object])```
+> ```id[Number] _.attach(domOrSelector[String || Element], state[String], fn[Function])```
 [[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/attach.md]]
 
 ####preventEvent
