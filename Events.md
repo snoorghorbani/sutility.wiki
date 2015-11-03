@@ -7,7 +7,7 @@
 [[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/activate.md]]
 
 ####attach
-> ```id[Number] _.attach(selctor[String || Element], state[String], fn[Function])```
+> ```id[Number] _.attach(selector[String || Element], state[String], fn[Function])```
 [[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/attach.md]]
 
 ####preventEvent
