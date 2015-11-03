@@ -1,15 +1,15 @@
 ####event
 > ```instance[singleton Object] _.catchAll(*config[Object])```
-[[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/Modules/catchAll.md]]
+[[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/event.md]]
 
 ####activate
 > ```instance[Object] _.dictionary.new(*default[Object])```
-[[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/Modules/dictionary.md]]
+[[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/activate.md]]
 
 ####attach
 > ```instance[Object] _.dictionary.new(*default[Object])```
-[[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/Modules/attach.md]]
+[[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/attach.md]]
 
 ####preventEvent
 > ```instance[Object] _.dictionary.new(*default[Object])```
-[[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/Modules/dictionary.md]]
+[[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/preventEvent.md]]
