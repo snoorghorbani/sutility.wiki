@@ -11,5 +11,4 @@
 [[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/attach.md]]
 
 ####preventEvent
-> ```instance[Object] _.dictionary.new(*default[Object])```
-[[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/preventEvent.md]]
+> ```void _.preventEvent(event[Event])```
