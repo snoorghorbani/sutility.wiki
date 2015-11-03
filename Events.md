@@ -3,7 +3,7 @@
 [[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/event.md]]
 
 ####activate
-> ```instance[Object] _.dictionary.new(*default[Object])```
+> ```void _.activate(selector[String || Element], classname[String || Array of String], fn[Function])```
 [[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/activate.md]]
 
 ####attach
