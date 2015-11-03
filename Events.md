@@ -1,5 +1,5 @@
 ####event
-> ```instance[singleton Object] _.catchAll(*config[Object])```
+> ```void _.event(selector[String || Element], state[String], fn[Function])```
 [[doc|https://github.com/snoorghorbani/sutility/blob/master/docs/events/event.md]]
 
 ####activate
