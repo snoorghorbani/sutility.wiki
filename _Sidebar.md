@@ -10,6 +10,7 @@
 * [[Patterns]]
 * [[Events]]
 * [[Modules]]
+* [[Prototype]]
 
 **Reference Docs**
 * [[API Reference]]
